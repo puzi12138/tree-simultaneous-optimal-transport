@@ -187,9 +187,9 @@ The edges of the compatibility graph are precisely the pairs in the following li
 ```math
 \begin{array}{c|c}
 \text{pair}&\text{condition}\\ \hline
-A_iB_j,\ A_iE_j,\ C_iE_j&i\le j\\
-C_iB_j&i\lt j\\
-B_jD,\ C_iD&\text{all indices}
+A_iB_j,\ A_iE_j,\ C_iE_j&i\le j
+\\ C_iB_j&i\lt j
+\\ B_jD,\ C_iD&\text{all indices}
 \end{array}
 ```
 
@@ -207,8 +207,8 @@ Every compatible set has coefficient sum at most $1$. Each compatible pair satis
 
 ```math
 \begin{aligned}
-X_i&=\{A_i,B_i\},& Y_i&=\{C_i,E_i\},& Z_i&=\{A_i,E_i\} && (1\le i\le n),\\
-G_0&=\{B_1,D\},&G_i&=\{B_{i+1},C_i,D\} && (1\le i\lt n),&G_n&=\{C_n,D\}.
+X_i&=\{A_i,B_i\},& Y_i&=\{C_i,E_i\},& Z_i&=\{A_i,E_i\} && (1\le i\le n),
+\\ G_0&=\{B_1,D\},&G_i&=\{B_{i+1},C_i,D\} && (1\le i\lt n),&G_n&=\{C_n,D\}.
 \end{aligned}
 ```
 

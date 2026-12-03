@@ -189,9 +189,9 @@ $$
 ```math
 \begin{array}{c|c}
 \text{切片对}&\text{条件}\\ \hline
-A_iB_j,\ A_iE_j,\ C_iE_j&i\le j\\
-C_iB_j&i\lt j\\
-B_jD,\ C_iD&\text{所有指标}
+A_iB_j,\ A_iE_j,\ C_iE_j&i\le j
+\\ C_iB_j&i\lt j
+\\ B_jD,\ C_iD&\text{所有指标}
 \end{array}
 ```
 
@@ -209,12 +209,12 @@ $$
 
 ```math
 \begin{aligned}
-X_i&=\{A_i,B_i\},& Y_i&=\{C_i,E_i\},& Z_i&=\{A_i,E_i\} && (1\le i\le n),\\
-G_0&=\{B_1,D\},&G_i&=\{B_{i+1},C_i,D\} && (1\le i\lt n),&G_n&=\{C_n,D\}.
+X_i&=\{A_i,B_i\},& Y_i&=\{C_i,E_i\},& Z_i&=\{A_i,E_i\} && (1\le i\le n),
+\\ G_0&=\{B_1,D\},&G_i&=\{B_{i+1},C_i,D\} && (1\le i\lt n),&G_n&=\{C_n,D\}.
 \end{aligned}
 ```
 
-用 $\mathcal S$ 表示这 $q$ 个集合，记 $\mathbf 1_S$ 为 $S$ 的示性向量，并令 $w=q^{-1}\sum_{S\in\mathcal S}\mathbf 1_S$。除了 $`D`$ 各切片都出现两次，$D$ 出现 $n+1$ 次。因此给定的切片质量向量为 $w'=(1+\epsilon)w$。由于 $a\cdot w'=1+\epsilon$，如果存在具有给定入选概率的相容集，其系数和的期望就会大于 $1$。所以全族不存在共同最优耦合。
+用 $`\mathcal S`$ 表示这 $`q`$ 个集合，记 $`\mathbf 1_S`$ 为 $`S`$ 的示性向量，并令 $`w=q^{-1}\sum_{S\in\mathcal S}\mathbf 1_S`$。除了 $`D`$ 各切片都出现两次，$`D`$ 出现 $`n+1`$ 次。因此给定的切片质量向量为 $`w'=(1+\epsilon)w`$。由于 $`a\cdot w'=1+\epsilon`$，如果存在具有给定入选概率的相容集，其系数和的期望就会大于 $`1`$。所以全族不存在共同最优耦合。
 
 ### 删去任意一行后构造耦合
 
